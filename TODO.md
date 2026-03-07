@@ -1,7 +1,3 @@
-# Backend Fix - Rename flightbooking to enrollement
-
-## Files to update (change package from com.example.flightbooking to com.example.enrollement):
-
 ### Main Application
 - [ ] StudentEnrollmentApplication.java
 
@@ -35,3 +31,4 @@
 - [ ] exception/DuplicateResourceException.java
 - [ ] exception/CapacityFullException.java
 - [ ] exception/DuplicateEnrollmentException.java
+ 
